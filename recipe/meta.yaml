@@ -1,5 +1,5 @@
 {% set name = "airportsdata" %}
-{% set version = "20261126" %}
+{% set version = "20261207" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/airportsdata-{{ version }}.tar.gz
-  sha256: bffb15311f0b0de3612d991fd4ed1153c6216bced46970428b89caf00a44c3e8
+  sha256: 90863fb60d125909514e80f5de9cf4a272cc37d0355482ff5cf2a3937761a328
 
 build:
   noarch: python
